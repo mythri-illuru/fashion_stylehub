@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | StyleHub</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/checkout.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <a href="index.html">StyleHub</a>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="cart.html">Cart</a></li>
+        </ul>
+
+    </nav>
+
+</header>
+
+<section class="checkout">
+
+    <div class="checkout-box">
+
+        <h2>Checkout</h2>
+
+        <form id="checkoutForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Full Name"
+                required>
+
+            <input
+                type="text"
+                id="address"
+                placeholder="Address"
+                required>
+
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Phone Number"
+                required>
+
+            <select id="payment">
+
+                <option>Cash on Delivery</option>
+
+                <option>UPI</option>
+
+                <option>Credit / Debit Card</option>
+
+            </select>
+
+            <button type="submit">
+                Place Order
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<script src="js/checkout.js"></script>
+<div id="toast"></div>
+
+<script src="js/toast.js"></script>
+</body>
+
+</html>

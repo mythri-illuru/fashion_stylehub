@@ -1,0 +1,224 @@
+.shop-banner{
+
+width:100%;
+
+background:#111;
+
+color:white;
+
+padding:80px 0;
+
+text-align:center;
+
+}
+
+.shop-banner h1{
+
+font-size:50px;
+
+margin-bottom:15px;
+
+}
+
+.shop-banner p{
+
+font-size:18px;
+
+color:#ddd;
+
+}
+
+.shop-products{
+
+width:90%;
+
+max-width:1200px;
+
+margin:80px auto;
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:30px;
+
+}
+.product-info p{
+    color:#777;
+    margin:10px 0;
+}
+
+.rating{
+    color:orange;
+    margin-bottom:10px;
+}
+
+/*==============================
+      FILTER BUTTONS
+==============================*/
+
+.filters{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:60px auto 20px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+}
+
+.filter-btn{
+
+    padding:12px 25px;
+
+    border:none;
+
+    background:#eee;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:.3s;
+}
+
+.filter-btn:hover{
+
+    background:#111;
+
+    color:white;
+}
+
+.filter-btn.active{
+
+    background:#e63946;
+
+    color:white;
+}
+
+/*==============================
+        SEARCH
+==============================*/
+
+.search-section{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:40px auto;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+#searchInput{
+
+    width:500px;
+
+    padding:15px 20px;
+
+    border:1px solid #ddd;
+
+    border-radius:8px;
+
+    outline:none;
+
+    font-size:16px;
+
+}
+
+#searchInput:focus{
+
+    border-color:#e63946;
+
+}
+
+/*==============================
+      CART BADGE
+==============================*/
+
+.cart-icon{
+
+    position:relative;
+
+    display:inline-block;
+
+}
+
+#cartCount{
+
+    position:absolute;
+
+    top:-10px;
+
+    right:-10px;
+
+    width:20px;
+
+    height:20px;
+
+    background:red;
+
+    color:white;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:12px;
+
+    font-weight:bold;
+
+}
+
+/*==============================
+      WISHLIST BUTTON
+==============================*/
+
+.wishlist-btn{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-bottom:10px;
+
+    background:white;
+
+    color:#e63946;
+
+    border:2px solid #e63946;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+.wishlist-btn:hover{
+
+    background:#e63946;
+
+    color:white;
+
+}

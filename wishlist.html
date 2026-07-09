@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>StyleHub</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/cart.css">
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+<a href="index.html">StyleHub</a>
+</div>
+<ul class="nav-links">
+
+    <li><a href="index.html">Home</a></li>
+    <li><a href="shop.html">Shop</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="wishlist.html">Wishlist</a></li>
+    <li><a href="cart.html">Cart</a></li>
+
+    <li><a href="login.html" id="loginLink">Login</a></li>
+
+    <li class="profile-menu" id="profileMenu" style="display:none;">
+
+        <button id="profileBtn">👤 <span id="userEmail"></span> ▼</button>
+
+        <div class="dropdown">
+
+            <a href="profile.html">My Profile</a>
+
+            <a href="orders.html">My Orders</a>
+
+            <a href="wishlist.html">Wishlist</a>
+
+            <a href="#" id="logoutBtn">Logout</a>
+
+        </div>
+
+    </li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="cart-container">
+
+<h2>My Wishlist</h2>
+
+<div id="wishlistItems"></div>
+
+</section>
+
+<script type="module" src="js/authState.js"></script>
+<script type="module" src="js/logout.js"></script>
+
+<script src="js/wishlist.js"></script>
+
+</body>
+</html>

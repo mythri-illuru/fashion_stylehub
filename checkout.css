@@ -1,0 +1,54 @@
+.checkout{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:80vh;
+
+}
+
+.checkout-box{
+
+    width:450px;
+    background:#fff;
+    padding:40px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+
+}
+
+.checkout-box h2{
+
+    text-align:center;
+    margin-bottom:25px;
+
+}
+
+.checkout-box input,
+.checkout-box select{
+
+    width:100%;
+    padding:14px;
+    margin-bottom:18px;
+    border:1px solid #ccc;
+    border-radius:8px;
+
+}
+
+.checkout-box button{
+
+    width:100%;
+    padding:14px;
+    background:#111;
+    color:#fff;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+
+}
+
+.checkout-box button:hover{
+
+    background:#e63946;
+
+}

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shop | StyleHub</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/shop.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+<a href="index.html">StyleHub</a>
+</div>
+
+<ul class="nav-links">
+
+    <li><a href="index.html">Home</a></li>
+    <li><a href="shop.html">Shop</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="wishlist.html">Wishlist</a></li>
+    <li><a href="cart.html">Cart</a></li>
+
+    <li><a href="login.html" id="loginLink">Login</a></li>
+
+    <li class="profile-menu" id="profileMenu" style="display:none;">
+
+        <button id="profileBtn">👤 <span id="userEmail"></span> ▼</button>
+
+        <div class="dropdown">
+
+            <a href="profile.html">My Profile</a>
+
+            <a href="orders.html">My Orders</a>
+
+            <a href="wishlist.html">Wishlist</a>
+
+            <a href="#" id="logoutBtn">Logout</a>
+
+        </div>
+
+    </li>
+
+</ul>
+
+<div class="nav-icons">
+
+<a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+<a href="#"><i class="fa-regular fa-heart"></i></a>
+
+<div class="cart-icon">
+
+    <a href="cart.html">
+        <i class="fa-solid fa-cart-shopping"></i>
+    </a>
+
+    <span id="cartCount">0</span>
+
+</div>
+<a href="#"><i class="fa-regular fa-user"></i></a>
+
+</div>
+
+</nav>
+
+</header>
+
+<section class="shop-banner">
+
+<h1>Shop</h1>
+
+<p>Discover Our Latest Fashion Collection</p>
+
+</section>
+<!-- ==========================
+        SEARCH BAR
+========================== -->
+
+<section class="search-section">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search products...">
+
+</section>
+<section class="filters">
+
+    <button class="filter-btn active" data-category="All">
+        All
+    </button>
+
+    <button class="filter-btn" data-category="Men">
+        Men
+    </button>
+
+    <button class="filter-btn" data-category="Women">
+        Women
+    </button>
+
+    <button class="filter-btn" data-category="Kids">
+        Kids
+    </button>
+
+    <button class="filter-btn" data-category="Accessories">
+        Accessories
+    </button>
+
+</section>
+<section class="shop-products">
+
+</section>
+
+
+<script type="module" src="js/authState.js"></script>
+<script type="module" src="js/logout.js"></script>
+
+<script src="js/shop.js"></script>
+<div id="toast"></div>
+<script src="js/toast.js"></script>
+<script src="js/cartCount.js"></script>
+</body>
+
+</html>

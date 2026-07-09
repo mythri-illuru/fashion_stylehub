@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StyleHub | Fashion Store</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ===== Header Start ===== -->
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <a href="#">StyleHub</a>
+        </div>
+
+        <ul class="nav-links">
+
+    <li><a href="index.html">Home</a></li>
+    <li><a href="shop.html">Shop</a></li>
+    
+    <li><a href="wishlist.html">Wishlist</a></li>
+    <li><a href="cart.html">Cart</a></li>
+
+    <li><a href="login.html" id="loginLink">Login</a></li>
+
+    <li class="profile-menu" id="profileMenu" style="display:none;">
+
+        <button id="profileBtn">👤 <span id="userEmail"></span> ▼</button>
+
+        <div class="dropdown">
+
+            <a href="profile.html">My Profile</a>
+
+            <a href="orders.html">My Orders</a>
+
+            <a href="wishlist.html">Wishlist</a>
+
+            <a href="#" id="logoutBtn">Logout</a>
+
+        </div>
+
+    </li>
+
+</ul>
+  
+        <div class="nav-icons">
+
+            <a href="#">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </a>
+
+            <a href="#">
+                <i class="fa-regular fa-heart"></i>
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+
+            <a href="#">
+                <i class="fa-regular fa-user"></i>
+            </a>
+
+        </div>
+
+    </nav>
+
+</header>
+
+<!-- ===== Header End ===== -->
+
+
+
+<!-- ================= HERO SECTION ================= -->
+
+<section class="hero">
+
+    <div class="hero-left">
+
+        <span class="tag">NEW ARRIVAL 2026</span>
+
+        <h1>
+            Elevate Your <br>
+            Fashion Style
+        </h1>
+
+        <p>
+            Discover premium fashion collections designed
+            for every occasion. StyleHub brings elegance,
+            comfort and confidence together.
+        </p>
+
+        <a href="#" class="shop-btn">
+            Shop Now
+        </a>
+
+    </div>
+
+    <div class="hero-right">
+
+        <img src="images/hero/hero.png" alt="Fashion Model">
+
+    </div>
+
+</section>
+
+<!-- ==========================
+        CATEGORIES
+=========================== -->
+
+<section class="categories">
+
+    <div class="section-heading">
+        <h2>Shop By Category</h2>
+        <p>Choose your favorite fashion collection</p>
+    </div>
+
+    <div class="category-grid">
+
+        <div class="category-card">
+
+            <div class="category-icon">
+                👕
+            </div>
+
+            <h3>Men</h3>
+
+            <p>Latest Shirts, Jeans, T-Shirts & More</p>
+
+        </div>
+
+        <div class="category-card">
+
+            <div class="category-icon">
+                👗
+            </div>
+
+            <h3>Women</h3>
+
+            <p>Trendy Dresses, Tops & Fashion Wear</p>
+
+        </div>
+
+        <div class="category-card">
+
+            <div class="category-icon">
+                🧒
+            </div>
+
+            <h3>Kids</h3>
+
+            <p>Comfortable Fashion For Kids</p>
+
+        </div>
+
+        <div class="category-card">
+
+            <div class="category-icon">
+                ⌚
+            </div>
+
+            <h3>Accessories</h3>
+
+            <p>Watches, Bags, Caps & Sunglasses</p>
+
+        </div>
+
+    </div>
+
+
+
+</section>
+
+<!-- ==========================
+        FEATURED PRODUCTS
+========================== -->
+
+<section class="featured-products">
+
+    <div class="section-heading">
+        <h2>Featured Products</h2>
+        <p>Our most popular fashion collections</p>
+    </div>
+
+    <div class="product-grid">
+
+        <!-- Product 1 -->
+        <div class="product-card">
+
+            <div class="product-image">
+                👕
+            </div>
+
+            <div class="product-info">
+
+                <h3>Classic T-Shirt</h3>
+
+                <div class="rating">
+                    ⭐⭐⭐⭐⭐
+                </div>
+
+                <h4>₹799</h4>
+
+                <button class="cart-btn">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Product 2 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+                👗
+            </div>
+
+            <div class="product-info">
+
+                <h3>Women's Dress</h3>
+
+                <div class="rating">
+                    ⭐⭐⭐⭐⭐
+                </div>
+
+                <h4>₹1499</h4>
+
+                <button class="cart-btn">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Product 3 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+                👟
+            </div>
+
+            <div class="product-info">
+
+                <h3>Running Shoes</h3>
+
+                <div class="rating">
+                    ⭐⭐⭐⭐☆
+                </div>
+
+                <h4>₹2499</h4>
+
+                <button class="cart-btn">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Product 4 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+                ⌚
+            </div>
+
+            <div class="product-info">
+
+                <h3>Smart Watch</h3>
+
+                <div class="rating">
+                    ⭐⭐⭐⭐⭐
+                </div>
+
+                <h4>₹3999</h4>
+
+                <button class="cart-btn">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==========================
+        SPECIAL OFFER
+========================== -->
+
+<section class="offer">
+
+    <div class="offer-content">
+
+        <span>LIMITED TIME OFFER</span>
+
+        <h2>Summer Collection 2026</h2>
+
+        <p>
+            Get up to <strong>50% OFF</strong> on selected fashion items.
+            Hurry! Offer ends soon.
+        </p>
+
+        <a href="#" class="offer-btn">Shop Collection</a>
+
+    </div>
+
+</section>
+
+<!-- ==========================
+        NEWSLETTER
+========================== -->
+
+<section class="newsletter">
+
+    <h2>Subscribe To Our Newsletter</h2>
+
+    <p>
+        Get the latest fashion updates and exclusive offers.
+    </p>
+
+    <form>
+
+        <input
+            type="email"
+            placeholder="Enter your email">
+
+        <button>
+            Subscribe
+        </button>
+
+    </form>
+
+</section>
+
+<footer>
+
+    <h2>StyleHub</h2>
+
+    <p>
+        Premium Fashion Store | Designed with ❤️
+    </p>
+
+    <p>
+        © 2026 StyleHub. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<link rel="stylesheet" href="css/style.css">
+<script type="module" src="js/logout.js"></script>
+<script type="module" src="js/authState.js"></script>
+<div id="toast"></div>
+<script src="js/toast.js"></script>
+<script src="js/cartCount.js"></script>
+</body>
+</html>
